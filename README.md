@@ -2,7 +2,7 @@
 
 Desarrollador backend · Integraciones y automatización · Chile
 
-[Portafolio web](https://pabloaceituno.github.io/) · [Versión PDF](docs/Portafolio_Pablo_Aceituno.pdf) · [LinkedIn](https://www.linkedin.com/in/pablo-aceituno-maureira-6ba56a279/)
+[Portafolio web](https://pabloaceituno.github.io/) · [Versión PDF](docs/Portafolio_Pablo_Aceituno.pdf) · [LinkedIn](https://www.linkedin.com/in/pablo-alejandro-aceituno-maureira-6ba56a279/)
 
 ## Experiencia en ADIPA
 
